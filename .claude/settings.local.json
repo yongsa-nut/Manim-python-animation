@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "WebSearch",
+      "Bash(uv:*)",
+      "Bash(..\\.venv\\Scripts\\python -m manim -pql python_animation.py PythonAnimation)",
+      "Bash(python -m manim:*)",
+      "Bash(.venv\\Scripts\\activate)",
+      "Bash(manim:*)",
+      "Bash(.venv\\\\Scripts\\\\python.exe -m manim:*)",
+      "Bash(./.venv/Scripts/python.exe -m manim:*)",
+      "Bash(python:*)",
+      "Bash(./.venv/Scripts/python.exe:*)",
+      "Bash(mkdir:*)",
+      "WebFetch(domain:docs.manim.community)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
